@@ -1,0 +1,12 @@
+Панорама неба «Kloppenheim 06 (Pure Sky)»
+
+Исходная HDR-панорама — Greg Zaal. Обработка неба — Jarod Guest.
+Проект Poly Haven распространяет этот ресурс по лицензии CC0 1.0 Universal.
+Страница работы: https://polyhaven.com/a/kloppenheim_06_puresky
+Условия Poly Haven: https://polyhaven.com/license
+Лицензия CC0: https://creativecommons.org/publicdomain/zero/1.0/
+Исходный файл: https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/kloppenheim_06_puresky_2k.hdr
+
+Для тренажёра изменены экспозиция и тональное отображение исходной HDR-панорамы.
+JPEG-текстура встроена в world.js. Для работы сцены интернет не требуется.
+Ферма, здания, поля, растительность и виртуальная модель движения созданы для проекта.

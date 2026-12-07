@@ -1,0 +1,14 @@
+{
+  "frameId": "test-001",
+  "image": "assets/model/marker.jpg",
+  "raw": "assets/model/camera-noisy.png",
+  "filtered": "assets/model/camera-filtered.png",
+  "width": 288,
+  "height": 192,
+  "method": "cv2.medianBlur(noisy, 3)",
+  "noisePixels": 4013,
+  "maeRaw": 9.181,
+  "maeFiltered": 5.545,
+  "unit": "из 255",
+  "description": "К чистому учебному кадру добавлен импульсный шум. Медиана окна 3 × 3 удаляет одиночные чёрные и белые пиксели. MAE измеряет среднее отклонение канала яркости от чистого эталона."
+}
